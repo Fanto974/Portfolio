@@ -1,0 +1,93 @@
+/* ============================================================
+   GLOBAL STYLES — Mathis Buclon Notebook
+   Loaded once in main.js. Component-specific styles go in
+   <style scoped> inside each .vue file.
+   ============================================================ */
+
+:root {
+  /* Paper / surfaces */
+  --paper: #0f1620;
+  --paper-2: #131c28;
+  --paper-3: #182331;
+  --cover: #0a1019;
+  --cover-edge: #1c2a3d;
+
+  /* Text */
+  --ink: #e8e4d6;
+  --ink-soft: #c9c3b0;
+  --ink-faint: #6e7384;
+  --ink-ghost: #3a4150;
+
+  /* Lines */
+  --line: #232e40;
+  --line-soft: #1b2533;
+
+  /* Accents */
+  --copper: #c97b4a;
+  --copper-soft: #a86a40;
+  --burgundy: #8c3a3a;
+  --moss: #6b8a5a;
+  --gold: #b89968;
+
+  /* Type */
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #07090d;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 50% 50%, rgba(201, 123, 74, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(140, 58, 58, 0.03) 0%, transparent 50%);
+}
+
+/* Subtle paper grain over everything */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.35;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2' seed='5'/%3E%3CfeColorMatrix values='0 0 0 0 0.05 0 0 0 0 0.04 0 0 0 0 0.02 0 0 0 0.18 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ============================================================
+   FADE-IN UTILITY
+   Add `class="fade-in"` (and optionally delay-1 .. delay-4)
+   to any element to make it fade up on mount.
+   ============================================================ */
+
+.fade-in {
+  animation: fadeUp 0.6s ease both;
+}
+.fade-in.delay-1 { animation-delay: 0.1s; }
+.fade-in.delay-2 { animation-delay: 0.2s; }
+.fade-in.delay-3 { animation-delay: 0.3s; }
+.fade-in.delay-4 { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
