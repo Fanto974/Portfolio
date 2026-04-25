@@ -18,7 +18,7 @@ export const projects = [
     meta: 'Personal',
     cta: 'view →',
     github: 'https://github.com/Fanto974/LXP_Project_2D',
-    image: '../../../public/img/unity.png',
+    image: './img/unity.png',
     pictogram: '❖',
     placeholderLabel: '// unity capture · pl. i'
   },
@@ -32,7 +32,7 @@ export const projects = [
     meta: 'Personal',
     cta: 'view →',
     github: 'https://github.com/Fanto974',
-    image: '../../../public/img/blender.png',
+    image: './img/blender.png',
     pictogram: '◆',
     placeholderLabel: '// blender render · pl. ii'
   },
