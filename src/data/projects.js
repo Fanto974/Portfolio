@@ -14,7 +14,7 @@ export const projects = [
     title: 'Unity Game Project',
     tags: ['C#', 'Unity', 'Game Design'],
     description:
-      'A game currently developement in Unity with C# — gameplay mechanics, player controls, scene management, and UI. Focus on modular code, clean architecture, and procedural generation.',
+      'A game currently in development in Unity with C# — gameplay mechanics, player controls, scene management, and UI. Focus on modular code, clean architecture, and procedural generation.',
     meta: 'Personal',
     cta: 'view →',
     github: 'https://github.com/Fanto974/LXP_Project_2D',
@@ -42,7 +42,7 @@ export const projects = [
     title: 'Python · ML & Conversational Agents',
     tags: ['Python', 'Machine Learning'],
     description:
-      'Experiments in machine learning by trying to guess the categories of a game in steam base on a giant dataset with algorithm like KNN or LightGBM',
+      'Experiments in machine learning by trying to guess the categories of a game on Steam based on a giant dataset with algorithms like KNN or LightGBM.',
     meta: 'Academic',
     cta: 'read →',
     github: 'https://github.com/Fanto974/MachineLearningS5',

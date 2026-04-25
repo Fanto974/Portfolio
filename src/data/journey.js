@@ -46,11 +46,11 @@ export const journey = [
     tag: 'Achievement'
   },
   {
-    date: '2025',
+    date: '2023',
     title: 'Linguistic stay',
-    place: 'Canada - 1 months',
+    place: 'Canada - 1 month',
     description:
-        'One month of immersive linguistic stay to learn and perfect my english.',
+        'One month of immersive linguistic stay to learn and perfect my English.',
     tag: 'International'
   },
   {
